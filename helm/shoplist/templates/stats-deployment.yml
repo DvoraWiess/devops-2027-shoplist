@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: stats
-          image: {{ .Values.stats.image.repository }}::{{ .Values.stats.image.tag}} 
+          image: {{ .Values.stats.image.repository }}:{{ .Values.stats.image.tag}} 
           imagePullPolicy: {{ .Values.imagePullPolicy}}
           env:
             - name: BACKEND_URL

@@ -1,0 +1,4 @@
+frontend:
+  nodePort: 30082
+stats:
+  replicas: 2

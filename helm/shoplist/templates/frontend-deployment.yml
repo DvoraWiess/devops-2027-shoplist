@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: {{ .Values.frontend.image.repository }}::{{ .Values.frontend.image.tag}}             # the image we built in step 1, including the tag
+          image: {{ .Values.frontend.image.repository }}:{{ .Values.frontend.image.tag}}             # the image we built in step 1, including the tag
           imagePullPolicy: {{ .Values.imagePullPolicy}}   # do not download: the image is already on this computer
           ports:
             - containerPort: 80 # nginx port (look at nginx.conf: listen)
